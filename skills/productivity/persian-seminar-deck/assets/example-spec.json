@@ -1,0 +1,72 @@
+{
+ "deck_title": "Seminar deck",
+ "author": "",
+ "cover": {
+  "title_fa": "موضوع پاور به فارسی",
+  "title_en": "English Title of the Paper",
+  "presenter": "نام و نام خانوادگی",
+  "student_id": "00000000",
+  "supervisor": "دکتر ...",
+  "course": "سمینار تخصصی",
+  "term": "بهار 1405"
+ },
+ "agenda": {
+  "title": "عناوین مورد بحث",
+  "items": [
+   "مقدمه و بیان مسئله",
+   "ساختار کلی مدل پیشنهادی",
+   "روش پیشنهادی",
+   "تنظیمات آزمایش و داده‌ها",
+   "تحلیل نتایج",
+   "نتیجه‌گیری و پیشنهادها"
+  ]
+ },
+ "slides": [
+  {
+   "type": "bullets_figure",
+   "title": "چرا این موضوع مهم است؟",
+   "bullets": [
+    "دو تا چهار خط کوتاه، هر خط یک ایده.",
+    "واژه لاتین (Fusion) در همان پاراگراف فارسی می‌نشیند."
+   ],
+   "figure": "figs/architecture.png"
+  },
+  {
+   "type": "bullets_wide_figure",
+   "title": "معماری مدل پیشنهادی",
+   "bullets": [
+    "توضیح کوتاه بالای شکل.",
+    "یک خط دوم در صورت نیاز."
+   ],
+   "figure": "figs/pipeline.png"
+  },
+  {
+   "type": "cards",
+   "title": "داده‌ها و معیارهای ارزیابی",
+   "cards": [
+    {"icon": "figs/icon1.png", "heading": "Dataset A", "body": "توضیح کوتاه."},
+    {"icon": "figs/icon2.png", "heading": "Dataset B", "body": "توضیح کوتاه."},
+    {"icon": "figs/icon3.png", "heading": "Metrics", "body": "توضیح کوتاه."}
+   ]
+  },
+  {
+   "type": "figure_frame",
+   "title": "عملکرد مدل",
+   "bullets": ["نتیجه اول.", "نتیجه دوم."],
+   "figure": "figs/result.png"
+  },
+  {
+   "type": "two_columns",
+   "title": "جمع‌بندی و چشم‌انداز",
+   "columns": [
+    {"icon": "figs/icon4.png", "lines": ["۱. نتیجه اول.", "۲. نتیجه دوم."]},
+    {"lines": ["۱. کار آینده اول.", "۲. کار آینده دوم."]}
+   ]
+  }
+ ],
+ "closing": {
+  "title": "با سپاس از توجه شما",
+  "note": "آماده پاسخگویی به سوالات اساتید و دانشجویان محترم هستم.",
+  "email": "name@university.ac.ir"
+ }
+}

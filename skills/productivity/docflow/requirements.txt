@@ -1,0 +1,19 @@
+# Core dependencies
+python-docx>=1.1.0
+openpyxl>=3.1.2
+reportlab>=4.0.0
+PyPDF2>=3.0.1
+python-pptx>=0.6.23
+pandas>=2.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
+matplotlib>=3.8.0
+# Core for template engine (HTML/CSS + Jinja templates)
+Jinja2>=3.1.0
+# Optional dependencies
+click>=8.1.0
+rich>=13.0.0
+python-magic>=0.4.27
+chardet>=5.2.0
+tqdm>=4.65.0
+python-dotenv>=1.0.0

@@ -1,0 +1,551 @@
+{
+  "generated": "2026-12-13",
+  "repo": "Ali-kahnamoye/hermes-skills-productivity",
+  "skill_count": 23,
+  "total_files": 390,
+  "total_bytes": 12048300,
+  "categories": {
+    "productivity": 23
+  },
+  "skills": [
+    {
+      "name": "arxiv-paper-writer",
+      "description": "Write LaTeX ML/AI review articles for arXiv using the IEEEtran template and verified BibTeX citations. Use when writing, planning, or continuing an arXiv review/survey paper, or when validating and repairing citations in an existing LaTeX project.",
+      "category": "productivity",
+      "path": "skills/productivity/arxiv-paper-writer",
+      "skill_md": "skills/productivity/arxiv-paper-writer/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 20,
+      "bytes": 394598,
+      "dirs": [
+        "assets",
+        "references",
+        "scripts",
+        "template"
+      ]
+    },
+    {
+      "name": "composio",
+      "description": "Route and complete Composio work across Composio For You and Composio Platform. Use when the user mentions Composio; wants an agent to use apps such as Gmail, Slack, GitHub, Notion, Calendar, or Linear; needs first-time setup, an SDK or MCP integration, CLI operation, tool approvals, Firewall hooks, a custom MCP server, migration guidance, current documentation, or help diagnosing a connection or tool call.",
+      "category": "productivity",
+      "path": "skills/productivity/composio",
+      "skill_md": "skills/productivity/composio/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 4,
+      "bytes": 40545,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "doc-coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+      "category": "productivity",
+      "path": "skills/productivity/doc-coauthoring",
+      "skill_md": "skills/productivity/doc-coauthoring/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 1,
+      "bytes": 15815,
+      "dirs": []
+    },
+    {
+      "name": "docflow-presentations-and-docs-skill",
+      "description": "DocFlow - Presentations and Docs Skill. Agent-agnostic office automation for DOCX/XLSX/PDF/PPTX with bilingual guidance (English/Español).",
+      "category": "productivity",
+      "path": "skills/productivity/docflow",
+      "skill_md": "skills/productivity/docflow/SKILL.md",
+      "version": "1.1.0",
+      "author": "Tao Jin (shynloc) [original], Rafael Lozano [modifications] & contributors",
+      "license": "MIT",
+      "tags": [
+        "office",
+        "docx",
+        "xlsx",
+        "pdf",
+        "pptx",
+        "automation",
+        "presentations",
+        "docs"
+      ],
+      "files": 105,
+      "bytes": 7151403,
+      "dirs": [
+        "_partials",
+        "brutalist-concrete",
+        "chart-comparison",
+        "chart-kpi-dashboard",
+        "charts",
+        "cover-blue",
+        "demo_assets",
+        "design-review",
+        "docs",
+        "documents",
+        "editorial-layout",
+        "examples",
+        "invoice-brutalist",
+        "invoice-modern",
+        "letter-formal",
+        "manifesto-grain",
+        "mono-editorial",
+        "office_suite",
+        "proposal-cover",
+        "question-3d",
+        "report-executive",
+        "report-minimal",
+        "revenue-streams",
+        "sales-pitch",
+        "screenshots",
+        "slides",
+        "src",
+        "startup-pitch",
+        "swiss-minimal",
+        "templates"
+      ]
+    },
+    {
+      "name": "document-to-action-items",
+      "description": "Extract cited obligations, deadlines, tasks from documents.",
+      "category": "productivity",
+      "path": "skills/productivity/document-to-action-items",
+      "skill_md": "skills/productivity/document-to-action-items/SKILL.md",
+      "version": "0.1.0",
+      "author": "Ben Barclay (benbarclay), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Documents",
+        "OCR",
+        "Action-Items",
+        "Deadlines",
+        "Extraction"
+      ],
+      "files": 1,
+      "bytes": 3913,
+      "dirs": []
+    },
+    {
+      "name": "google-workspace",
+      "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
+      "category": "productivity",
+      "path": "skills/productivity/google-workspace",
+      "skill_md": "skills/productivity/google-workspace/SKILL.md",
+      "version": "1.2.0",
+      "author": "Nous Research",
+      "license": "MIT",
+      "tags": [
+        "Google",
+        "Gmail",
+        "Calendar",
+        "Drive",
+        "Sheets",
+        "Docs",
+        "Contacts",
+        "Email",
+        "OAuth"
+      ],
+      "files": 7,
+      "bytes": 89986,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "litprog",
+      "description": "Literate programming: .lit.md with prose, diagrams, tangling code.",
+      "category": "productivity",
+      "path": "skills/productivity/litprog",
+      "skill_md": "skills/productivity/litprog/SKILL.md",
+      "version": "1.0.0",
+      "author": "",
+      "license": "MIT",
+      "tags": [
+        "literate-programming",
+        "documentation",
+        "pandoc"
+      ],
+      "files": 10,
+      "bytes": 51380,
+      "dirs": [
+        "assets",
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "live-dashboard",
+      "description": "Build self-updating dashboards from live sources.",
+      "category": "productivity",
+      "path": "skills/productivity/live-dashboard",
+      "skill_md": "skills/productivity/live-dashboard/SKILL.md",
+      "version": "0.2.0",
+      "author": "Teknium (teknium1), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "dashboards",
+        "monitoring",
+        "status",
+        "automation",
+        "reporting"
+      ],
+      "files": 1,
+      "bytes": 8328,
+      "dirs": []
+    },
+    {
+      "name": "maps",
+      "description": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.",
+      "category": "productivity",
+      "path": "skills/productivity/maps",
+      "skill_md": "skills/productivity/maps/SKILL.md",
+      "version": "1.2.0",
+      "author": "Mibayy",
+      "license": "MIT",
+      "tags": [
+        "maps",
+        "geocoding",
+        "places",
+        "routing",
+        "distance",
+        "directions",
+        "nearby",
+        "location",
+        "openstreetmap",
+        "nominatim",
+        "overpass",
+        "osrm"
+      ],
+      "files": 2,
+      "bytes": 53383,
+      "dirs": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "marp-slide",
+      "description": "Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide creation, presentations, or Marp documents. Supports custom themes, image layouts, and \"make it look good\" requests with automatic quality improvements.",
+      "category": "productivity",
+      "path": "skills/productivity/marp-slide",
+      "skill_md": "skills/productivity/marp-slide/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 23,
+      "bytes": 87972,
+      "dirs": [
+        "assets",
+        "references"
+      ]
+    },
+    {
+      "name": "meeting-action-items",
+      "description": "Turn meeting notes into cited decisions, owners, tickets.",
+      "category": "productivity",
+      "path": "skills/productivity/meeting-action-items",
+      "skill_md": "skills/productivity/meeting-action-items/SKILL.md",
+      "version": "0.1.0",
+      "author": "Ben Barclay (benbarclay), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Meetings",
+        "Action-Items",
+        "Follow-Up",
+        "Productivity"
+      ],
+      "files": 1,
+      "bytes": 3798,
+      "dirs": []
+    },
+    {
+      "name": "microsoft-office",
+      "description": "Create, read, and edit Word, PowerPoint, and Excel files.",
+      "category": "productivity",
+      "path": "skills/productivity/microsoft-office",
+      "skill_md": "skills/productivity/microsoft-office/SKILL.md",
+      "version": "2.0.0",
+      "author": "Nous Research",
+      "license": "MIT",
+      "tags": [
+        "office",
+        "word",
+        "docx",
+        "powerpoint",
+        "pptx",
+        "excel",
+        "xlsx",
+        "csv",
+        "documents",
+        "slides",
+        "spreadsheets"
+      ],
+      "files": 30,
+      "bytes": 253361,
+      "dirs": [
+        "references",
+        "scripts",
+        "tests"
+      ]
+    },
+    {
+      "name": "odl-pdf",
+      "description": "Procedure for extracting structured data from PDFs with opendataloader-pdf (ODL) correctly: read the installed tool's own help to discover its current options, build the minimal command for the user's goal, verify the extraction actually succeeded, and diagnose silent failures the tool does not report. Use when the user is using, evaluating, or considering opendataloader-pdf/ODL to extract, parse, or convert PDF content to text, markdown, JSON, or HTML — including scanned-PDF OCR, tables, bounding boxes, or a RAG pipeline over PDFs. Do NOT use for PDF merge/split/rotate, Office-format conversion, form filling, or PDF/UA accessibility-compliance tagging.",
+      "category": "productivity",
+      "path": "skills/productivity/odl-pdf",
+      "skill_md": "skills/productivity/odl-pdf/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "Apache-2.0",
+      "tags": [],
+      "files": 12,
+      "bytes": 91215,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "pdf",
+      "description": "PDF files: create, read, merge, fill, OCR, edit text.",
+      "category": "productivity",
+      "path": "skills/productivity/pdf",
+      "skill_md": "skills/productivity/pdf/SKILL.md",
+      "version": "1.1.0",
+      "author": "Nous Research",
+      "license": "MIT",
+      "tags": [
+        "pdf",
+        "documents",
+        "forms",
+        "ocr",
+        "text-extraction",
+        "reportlab",
+        "pypdf",
+        "pdfplumber",
+        "pymupdf",
+        "marker"
+      ],
+      "files": 21,
+      "bytes": 111315,
+      "dirs": [
+        "references",
+        "scripts",
+        "tests"
+      ]
+    },
+    {
+      "name": "persian-academic-report-writing",
+      "description": "Write Persian academic reports in university format.",
+      "category": "productivity",
+      "path": "skills/productivity/persian-academic-report-writing",
+      "skill_md": "skills/productivity/persian-academic-report-writing/SKILL.md",
+      "version": "1.0.0",
+      "author": "Nous Research",
+      "license": "MIT",
+      "tags": [
+        "persian",
+        "rtl",
+        "academic",
+        "report",
+        "university",
+        "writing",
+        "word",
+        "docx",
+        "latex",
+        "shahrood"
+      ],
+      "files": 4,
+      "bytes": 31617,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "persian-seminar-deck",
+      "description": "Persian seminar PowerPoint decks (RTL, fixed template).",
+      "category": "productivity",
+      "path": "skills/productivity/persian-seminar-deck",
+      "skill_md": "skills/productivity/persian-seminar-deck/SKILL.md",
+      "version": "1.0.1",
+      "author": "Nous Research",
+      "license": "MIT",
+      "tags": [
+        "powerpoint",
+        "pptx",
+        "persian",
+        "farsi",
+        "rtl",
+        "seminar",
+        "university",
+        "slides"
+      ],
+      "files": 9,
+      "bytes": 1038103,
+      "dirs": [
+        "assets",
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+      "category": "productivity",
+      "path": "skills/productivity/pptx",
+      "skill_md": "skills/productivity/pptx/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "tags": [],
+      "files": 58,
+      "bytes": 1199661,
+      "dirs": [
+        "ISO-IEC29500-4_2016",
+        "ecma",
+        "fouth-edition",
+        "helpers",
+        "mce",
+        "microsoft",
+        "office",
+        "schemas",
+        "scripts",
+        "validators"
+      ]
+    },
+    {
+      "name": "product-price-monitor",
+      "description": "Watch product, flight, or listing prices; alert on target.",
+      "category": "productivity",
+      "path": "skills/productivity/product-price-monitor",
+      "skill_md": "skills/productivity/product-price-monitor/SKILL.md",
+      "version": "0.1.0",
+      "author": "Ben Barclay (benbarclay), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Prices",
+        "Availability",
+        "Shopping",
+        "Travel",
+        "Alerts"
+      ],
+      "files": 1,
+      "bytes": 4396,
+      "dirs": []
+    },
+    {
+      "name": "seo-geo-content-workflow",
+      "description": "Use when building SEO/GEO content: brief to publish.",
+      "category": "productivity",
+      "path": "skills/productivity/seo-geo-content-workflow",
+      "skill_md": "skills/productivity/seo-geo-content-workflow/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "SEO",
+        "GEO",
+        "Content",
+        "Research",
+        "Publishing"
+      ],
+      "files": 4,
+      "bytes": 23489,
+      "dirs": [
+        "references",
+        "scripts",
+        "templates"
+      ]
+    },
+    {
+      "name": "teams-meeting-pipeline",
+      "description": "Teams meeting summaries, job replay, Graph subscriptions.",
+      "category": "productivity",
+      "path": "skills/productivity/teams-meeting-pipeline",
+      "skill_md": "skills/productivity/teams-meeting-pipeline/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent + Teknium",
+      "license": "MIT",
+      "tags": [
+        "Teams",
+        "Microsoft Graph",
+        "Meetings",
+        "Productivity",
+        "Operations"
+      ],
+      "files": 1,
+      "bytes": 7206,
+      "dirs": []
+    },
+    {
+      "name": "virastar",
+      "description": "Use when auditing or editing Persian academic writing.",
+      "category": "productivity",
+      "path": "skills/productivity/virastar",
+      "skill_md": "skills/productivity/virastar/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 21,
+      "bytes": 218240,
+      "dirs": [
+        "overlays",
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "weekly-review-planning",
+      "description": "Weekly reset: commitments, stalled work, next-week plan.",
+      "category": "productivity",
+      "path": "skills/productivity/weekly-review-planning",
+      "skill_md": "skills/productivity/weekly-review-planning/SKILL.md",
+      "version": "0.1.0",
+      "author": "Ben Barclay (benbarclay), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Weekly-Review",
+        "Planning",
+        "Tasks",
+        "Calendar",
+        "Productivity"
+      ],
+      "files": 1,
+      "bytes": 3955,
+      "dirs": []
+    },
+    {
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \\\"the xlsx in my downloads\\\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "category": "productivity",
+      "path": "skills/productivity/xlsx",
+      "skill_md": "skills/productivity/xlsx/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "tags": [],
+      "files": 53,
+      "bytes": 1164621,
+      "dirs": [
+        "ISO-IEC29500-4_2016",
+        "ecma",
+        "fouth-edition",
+        "helpers",
+        "mce",
+        "microsoft",
+        "office",
+        "schemas",
+        "scripts",
+        "validators"
+      ]
+    }
+  ]
+}
